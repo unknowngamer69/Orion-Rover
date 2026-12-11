@@ -25,6 +25,19 @@ A browser-based control panel to log into the rover. It has features of Live cam
 
 ---
 
+## On Shape CAD Project Files Links:
+
+- [Assembled Model File](https://cad.onshape.com/documents/b9300da5c272dc3c14505632/w/9cae876df3e8ac84f68b14d4/e/1b0aeb3917ba6207edd63482?renderMode=0&uiState=6b1bfb9a39a561a767e8d155)
+- [Camera Mount File](https://cad.onshape.com/documents/ebbeffdaeadff0f95e1c1cce/w/3c80baa66690abb999d67b70/e/e65083eb9aeebcdd0286fc2b)
+- [Inside Floor 1 File](https://cad.onshape.com/documents/e920fa9a8ef3e26c9ab6fb2a/w/dbebdab54896dc33b4062f6e/e/891a6b5ffcdd7003894aef17)
+- [Inside Floor 2 File](https://cad.onshape.com/documents/e7011432dcc325a7585ebc04/w/6a70d69b729304036634bf1e/e/ded1361abb8b8257757704b7)
+- [Lower Base File](https://cad.onshape.com/documents/5eaa31bd1097e43be8d8e171/w/cd8e84a05fd3921bca12b73e/e/0bc74224fbcad53def4e5449)
+- [Main Base File](https://cad.onshape.com/documents/b9300da5c272dc3c14505632/w/9cae876df3e8ac84f68b14d4/e/9e4b23a9619687894729cee5?renderMode=0&uiState=6b1bfb27c4495648b458d782)
+- [Main Top File](https://cad.onshape.com/documents/69597c370c579267a63221b2/w/88a54be59fda7668b2a19e98/e/a72752c1f48628111974e526)
+- [Wheel File](https://cad.onshape.com/documents/12e515bb38d33c52ab48aa27/w/ee861143201e3a39c6cd2c4b/e/54b2f7b38b936ca75abc6999)
+
+---
+
 ## Credits & Authors
 
 - **Krish (CAD, 3D Design, Web UI & Component Research)** – [@unknowngamer69](https://github.com/unknowngamer69)
