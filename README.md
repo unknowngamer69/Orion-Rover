@@ -25,27 +25,6 @@ A browser-based control panel to log into the rover. It has features of Live cam
 
 ---
 
-## Electronics- GREG
-
-The rover has GREG, a custom Single Board Computer (SBC) and Motor Driver system designed from scratch by Shaurya.
-
-### Main Computer (GREG SBC)
-- **Processor (SoC):** Allwinner T527
-- **RAM:** 2 GB Samsung LPDDR4
-- **Power Management:** AXP717-family PMIC
-- **Storage:** MicroSD card slot
-- **Ports & Networking:** Ethernet, 2× USB-A, 1× USB-C
-- **Display Support:** HDMI + 5" LCD interface
-- **Cameras:** Supports up to 3 cameras (2 with multiplexing)
-- **Sensors:** 6× ToF (Time-of-Flight) distance sensors + LiDAR
-
-### Motor Driver Board
-- **Microcontroller (MCU):** STM32G4
-- **Motor Drivers:** 3× DRV8262
-- **Motors:** Supports 6× brushed DC motors with built-in encoders
-
----
-
 ## Credits & Authors
 
 - **Krish (CAD, 3D Design, Web UI & Component Research)** – [@unknowngamer69](https://github.com/unknowngamer69)
